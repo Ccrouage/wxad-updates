@@ -1,8 +1,8 @@
 {
-  "version": "v3.0.4",
-  "notes": "1. 更新界面不再显示平台地址与后端信息\n2. 更新下载实时进度、缓存自动清理、前后缀「无」、广告词预览全显",
-  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.0.4/wxad_v3.0.4.zip",
-  "size": 95386845,
-  "sha256": "2e211459451674bd20c50622bd2d086ecb4bb8adc8902e25d84f04ebcdcdac5e",
+  "version": "v3.0.5",
+  "notes": "1. 发送状态新增「可操作时不显示提示文字」，默认2秒后自动消失\n2. 提示窗自适应文字宽度、中央提示加80%自适应背景\n3. 发送间隔中改绿色，显示「下条X秒后开始」+下个群名\n4. 修复失败后切下个群提示文字消失；Alt+C/X关闭后先托盘恢复再UIA",
+  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.0.5/wxad_v3.0.5.zip",
+  "size": 95392364,
+  "sha256": "280a87d04e2057da1daf79546de514844ec464bab3bbb068e1b2ffd9795abbc7",
   "published_at": "2026-12-25"
 }
