@@ -1,8 +1,8 @@
 {
-  "version": "v3.0.6",
-  "notes": "1. 前后缀预览固定高度自适应字号，界面与按钮间距不再被长广告词拉长\n2. 修复广告词首位全角空格 U+3000 在预览中不显示\n3. 其余功能与 v3.0.5 一致",
-  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.0.6/wxad_v3.0.6.zip",
-  "size": 95394981,
-  "sha256": "de78316d519a259088ef4ca3ad79122f3743283a2367b5a6032be2d42c6ffb03",
+  "version": "v3.0.7",
+  "notes": "1. 前后缀预览固定 13pt 清晰字号，长广告词不再缩小看不清\n2. 预览框随文字内容自适应增高（180~560px），超长可在框内滚动\n3. 其他按钮位置与间距保持不变，首位全角空格保留",
+  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.0.7/wxad_v3.0.7.zip",
+  "size": 95394828,
+  "sha256": "3fbc296d5754a1f6b535ff6560af65a3b19f7e4710f442bc1a81fa47e4b0f5ed",
   "published_at": "2026-12-25"
 }
