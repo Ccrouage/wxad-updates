@@ -1,8 +1,8 @@
 {
-  "version": "v3.0.3",
-  "notes": "1. 更新下载实时显示已下载大小、百分比与速度\n2. 显示校验解压与覆盖重启阶段，自动清理更新缓存",
-  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.0.3/wxad_v3.0.3.zip",
-  "size": 95384803,
-  "sha256": "5db4c6f825de060924cd89fea93ca2ee735657ea8d393774aa106470abf6b514",
+  "version": "v3.0.4",
+  "notes": "1. 更新界面不再显示平台地址与后端信息\n2. 更新下载实时进度、缓存自动清理、前后缀「无」、广告词预览全显",
+  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.0.4/wxad_v3.0.4.zip",
+  "size": 95386845,
+  "sha256": "2e211459451674bd20c50622bd2d086ecb4bb8adc8902e25d84f04ebcdcdac5e",
   "published_at": "2026-12-25"
 }
