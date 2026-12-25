@@ -1,8 +1,8 @@
 {
-  "version": "v3.0.2",
-  "notes": "1. 前后缀生成方式新增「无（不添加）」，可完全不加前缀或后缀\n2. 广告词预览完全自适应显示、内置 GitHub 云平台自动更新与国内镜像回退",
-  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.0.2/wxad_v3.0.2.zip",
-  "size": 95381435,
-  "sha256": "d29cfc9575624b20d5b4f7bc1b3e4ec434ab34b0207b699c90a57f547052e5c5",
+  "version": "v3.0.3",
+  "notes": "1. 更新下载实时显示已下载大小、百分比与速度\n2. 显示校验解压与覆盖重启阶段，自动清理更新缓存",
+  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.0.3/wxad_v3.0.3.zip",
+  "size": 95384803,
+  "sha256": "5db4c6f825de060924cd89fea93ca2ee735657ea8d393774aa106470abf6b514",
   "published_at": "2026-12-25"
 }
