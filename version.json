@@ -1,8 +1,8 @@
 {
-  "version": "v3.0.7",
-  "notes": "1. 前后缀预览固定 13pt 清晰字号，长广告词不再缩小看不清\n2. 预览框随文字内容自适应增高（180~560px），超长可在框内滚动\n3. 其他按钮位置与间距保持不变，首位全角空格保留",
-  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.0.7/wxad_v3.0.7.zip",
-  "size": 95394828,
-  "sha256": "3fbc296d5754a1f6b535ff6560af65a3b19f7e4710f442bc1a81fa47e4b0f5ed",
-  "published_at": "2026-12-25"
+  "version": "v3.1.0",
+  "notes": "1. 「任务统计」入口放回「运行日志」后方，点击弹出独立统计窗口\n2. 修复清空统计无反应：同时清空任务统计与发送历史，趋势图/群排行/历史表同步归零\n3. 重做统计列表排版，固定合理列宽与行高，解决文字遮挡、看不全",
+  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.1.0/wxad_v3.1.0.zip",
+  "size": 95417292,
+  "sha256": "6e04435b50ed583bb3858560fb3219bbba2c6673fbf3225937b61eb6cf33fdef",
+  "published_at": "2026-12-29"
 }
