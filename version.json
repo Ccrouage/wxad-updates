@@ -1,8 +1,8 @@
 {
-  "version": "v3.1.0",
-  "notes": "1. 「任务统计」入口放回「运行日志」后方，点击弹出独立统计窗口\n2. 修复清空统计无反应：同时清空任务统计与发送历史，趋势图/群排行/历史表同步归零\n3. 重做统计列表排版，固定合理列宽与行高，解决文字遮挡、看不全",
-  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.1.0/wxad_v3.1.0.zip",
-  "size": 95417292,
-  "sha256": "6e04435b50ed583bb3858560fb3219bbba2c6673fbf3225937b61eb6cf33fdef",
-  "published_at": "2026-12-29"
+  "version": "v3.1.1",
+  "notes": "1. 准确识别被踢出/已退出/已解散群并自动跳过下一个，不卡死不中断\n2. 区分自动中止与手动停止，日志与统计显示真实中止原因\n3. 群列表刷新按红=被踢出/橙=已退出/紫=已解散整行标注\n4. 统计界面补全明细分类、中止原因与说明，发送结果说明列完整显示",
+  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.1.1/wxad_v3.1.1.zip",
+  "size": 95435589,
+  "sha256": "dafd47853f09f8aab4b81d2fe30da9b6ab848a0a55ae00ed638e8592b36d161b",
+  "published_at": "2026-12-30"
 }
