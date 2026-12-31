@@ -1,8 +1,8 @@
 {
-  "version": "v3.1.1",
-  "notes": "1. 准确识别被踢出/已退出/已解散群并自动跳过下一个，不卡死不中断\n2. 区分自动中止与手动停止，日志与统计显示真实中止原因\n3. 群列表刷新按红=被踢出/橙=已退出/紫=已解散整行标注\n4. 统计界面补全明细分类、中止原因与说明，发送结果说明列完整显示",
-  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.1.1/wxad_v3.1.1.zip",
-  "size": 95435589,
-  "sha256": "dafd47853f09f8aab4b81d2fe30da9b6ab848a0a55ae00ed638e8592b36d161b",
-  "published_at": "2026-12-30"
+  "version": "v3.1.5",
+  "notes": "1. 从微信本地缓存精确识别被踢出/已退出/已解散群，折叠的聊天里的群也能自动识别并隐藏\n2. 退出/被踢时间取微信系统消息精确时间（精确到秒），明细同步显示真实群名称与群备注\n3. 修复账号解密目录指向旧快照的问题，群列表与状态同源",
+  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.1.5/wxad_v3.1.5.zip",
+  "size": 95470838,
+  "sha256": "d1067cb5b4fe9b8e05a42825e19cf75f0ed804cac10983eb16dacae0b1b61fed",
+  "published_at": "2026-12-31"
 }
