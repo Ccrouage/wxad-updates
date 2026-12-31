@@ -1,8 +1,8 @@
 {
-  "version": "v3.1.5",
-  "notes": "1. 从微信本地缓存精确识别被踢出/已退出/已解散群，折叠的聊天里的群也能自动识别并隐藏\n2. 退出/被踢时间取微信系统消息精确时间（精确到秒），明细同步显示真实群名称与群备注\n3. 修复账号解密目录指向旧快照的问题，群列表与状态同源",
-  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.1.5/wxad_v3.1.5.zip",
-  "size": 95470838,
-  "sha256": "d1067cb5b4fe9b8e05a42825e19cf75f0ed804cac10983eb16dacae0b1b61fed",
+  "version": "v3.2.1",
+  "notes": "1. 重爆更新内容，火速进行更新，新增好友列表。可以好友和群同步配置发送广告。\n2. 新增加“问题反馈”模块，你的需求、问题可以直接反馈给我，我来增加或修复\n3. 优化界面布局，优化bug，提示使用感受。",
+  "url": "https://github.com/Ccrouage/wxad-updates/releases/download/v3.2.1/wxad_v3.2.1.zip",
+  "size": 95543092,
+  "sha256": "af9b31e8ec33d2de78d3be9346e2b5f2cf63fed21d70b45e040c746bc598521e",
   "published_at": "2026-12-31"
 }
